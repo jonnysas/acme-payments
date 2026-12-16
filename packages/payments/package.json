@@ -1,0 +1,1 @@
+{ "name": "@acme/payments", "version": "2.3.0", "main": "src/index.ts", "types": "src/index.ts" }
