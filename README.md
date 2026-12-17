@@ -1,6 +1,6 @@
 # acme-payments
 
-A tiny example for the article "AI Code Review Has an Address Problem" by Yonatan Sason. Nothing here is real company code.
+A tiny example for Yonatan Sason's article in The New Stack on code review's address problem. Nothing here is real company code.
 
 A shared payments library whose `getPayment()` returns a `PaymentStatus`. The `add-refunds` branch adds `"refunded"` to that type and would ship as a minor version. Its consumer lives in a separate repository: [acme-admin](https://github.com/jonnysas/acme-admin).
 
